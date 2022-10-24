@@ -114,7 +114,9 @@ for(i=0;i<=98;i++)
 }
 ```
 Somma valori
-`mat[max-1][N]=mat[max-1][N]+mat[max][N];`
+```
+mat[max-1][N]=mat[max-1][N]+mat[max][N];
+```
 Azzeramento ultima riga
 ```
 for(i=0;i<=99;i++)										
