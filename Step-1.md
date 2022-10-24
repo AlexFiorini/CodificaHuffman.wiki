@@ -126,7 +126,8 @@ for(i=0;i<=99;i++)
 ```
 Stampa matrice a video
 ```
-for(r=0;r<max;r++)														{
+for(r=0;r<max;r++)
+{
 	for(c=0;c<99;c++)
 	{
 		if(mat[r][N]!=0 && mat[r][c]!=0)
