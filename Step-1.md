@@ -17,7 +17,9 @@ int Lunghezza (char s[100])
 ```
 
 Inizializzazione di un array di puntatori di tipo intero.
-`int **mat=new int *[100];`
+```
+int **mat=new int *[100];
+```
 
 Creazione array dinamici.
 ```
