@@ -10,7 +10,7 @@ int Lunghezza (char s[100])
 	i=0;
 	do
 	{
-		i++;
+	   i++;
 	}while(s[i]!='\0');
   	return i;
 }
