@@ -2,7 +2,7 @@
 
 Il compito dello step 1 era quello che, ricevuta una stringa in ingresso il programma doveva costruire e stampare a video le matrici delle frequenze dei caratteri presenti nella stringa.
 
-Questa funzione permette di calcolare la lunghezza della stringa ricevuta in ingresso.
+Calcolo della lunghezza della stringa ricevuta in ingresso.
 ```
 int Lunghezza (char s[100])  
 {
@@ -21,14 +21,14 @@ Inizializzazione di un array di puntatori di tipo intero.
 int **mat=new int *[100];
 ```
 
-Creazione array dinamici.
+Creazione degli array dinamici.
 ```
 for(i=0;i<100;i++)
 {
 	*(mat+i)=new int[100];
 }
 ```
-Inizializzazione matrice a zero.
+Inizializzazione matrice di interi con zero.
 ```
 for(r=0;r<100;r++)
 {
@@ -45,7 +45,7 @@ gets(s);
 i=Lunghezza(s);
 l=s;
 ```
-Conta caratteri.
+Conteggio della frequenza dei caratteri presenti nella stringa.
 ```
 for(i=0;i<=255;i++)										 
 {
@@ -58,16 +58,6 @@ for(i=0;i<=255;i++)
 		mat[r][0]=i;
 		mat[r][N]=count;
 		r++;
-	}
-}
-```
-Matrice non ordinata.
-```
-for(r=0;r<100;r++)					
-{
-	if(mat[r][N]!=0)
-	{
-		printf("%c -> %d\n", mat[r][0],  mat[r][N]);
 	}
 }
 ```
@@ -113,7 +103,7 @@ for(i=0;i<=98;i++)
 	}
 }
 ```
-Somma valori
+Somma valori dei caratteri sommati
 ```
 mat[max-1][N]=mat[max-1][N]+mat[max][N];
 ```
