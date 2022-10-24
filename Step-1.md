@@ -4,14 +4,14 @@ Il compito dello step 1 era quello che, ricevuta una stringa in ingresso il prog
 
 Questa funzione permette di calcolare la lunghezza della stringa ricevuta in ingresso.
 `int Lunghezza (char s[100])  
-{  
-	int i;  
-	i=0;  
-	do  
-	{  
-		i++;  
-	}while(s[i]!='\0');  
-	return i;  
+{
+  int i;
+  i=0;
+  do
+  {
+    i++;
+  }while(s[i]!='\0');
+  return i;
 }`
 
 Inizializzazione di un array di puntatori
