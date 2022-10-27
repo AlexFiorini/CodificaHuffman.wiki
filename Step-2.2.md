@@ -1,5 +1,12 @@
 [Non è possibile realizzare la codifica con int](https://stackoverflow.com/a/17713185/19370254)
 
+Struct codifica
+```
+typedef struct Codifica{
+	int val;
+	struct Codifica *succ;
+}Codifica;
+```
 Funzione che serve per capire se il carattere è presente o meno nella stringa
 ```
 void presenza(char* arr, int lett[])
