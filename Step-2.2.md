@@ -86,8 +86,7 @@ void salvacod(Nodo* f)
 						c=fgetc(fp);
 						i++;
 					}while(c=='1' || c=='0');		
-					fseek(fp, position, SEEK_SET);	//Torna alla prima cifra
-					
+					fseek(fp, position, SEEK_SET);	
 					char codifica[i];				
 					fgets(codifica, N, fp);			
 					strcpy(f->codifica, codifica);
