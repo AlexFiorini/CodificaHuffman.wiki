@@ -49,21 +49,57 @@ void codificacaratteri(Nodo* f, char lettera, Codifica* codi)
 ```
 Funzione che salva la codifica di ogni carattere all'interno dell'array codifica che si trova nella struct
 ```
-void print2DUtil(Nodo * root, int space) 
+void salvacod(Nodo* f)
 {
-    if (root == NULL)
-        return;
-
-	space += COUNT;
-
-	print2DUtil(root -> dx, space);
-    printf("\n");
-    for (int i = COUNT; i < space; i++)
-        printf(" ");
-
-    printf("%c\n", root -> lett);
-    
-    print2DUtil(root -> sx, space);
+	char lett, c, nul[N];
+	FILE *fp=fopen("Codifiche.txt", "r");
+	int i, flag=0;
+	fseek(fp, 0, SEEK_END);
+	unsigned long position, end=ftell(fp);
+	fseek(fp, 0, SEEK_SET);
+	
+	if(f!=NULL)
+	{
+		if(f->lett==(char)3)
+		{
+			fclose(fp);
+			salvacod(f->sx);
+			salvacod(f->dx);	
+		}
+		else
+		{
+			do
+			{
+				i=-1;
+				fscanf(fp, "%c", &lett);						//Leggi lettera
+				if(lett!=f->lett)
+				{
+						fscanf(fp, "%c", &c);		//Leggi spazio
+						fgets(nul, N, fp);			//Leggi stringa
+				}
+				else
+				{
+					c=fgetc(fp);					//Spazio
+					position=ftell(fp);				//Salva posizione prima cifra
+					do
+					{
+						c=fgetc(fp);
+						i++;
+					}while(c=='1' || c=='0');		//Calcola dimensioni codifica
+					fseek(fp, position, SEEK_SET);	//Torna alla prima cifra
+					
+					char codifica[i];				//Crea array
+					fgets(codifica, N, fp);			//Leggi codifica
+					strcpy(f->codifica, codifica);
+					fclose(fp);
+					salvacod(f->sx);
+					salvacod(f->dx);
+					flag=1;
+				}
+			}while(ftell(fp)!=end && flag!=1);
+		}
+	}
+	fclose(fp);
 }
 ```
 Ciclo iterativo per codificare tutti i nodi e per stampare le codifiche
