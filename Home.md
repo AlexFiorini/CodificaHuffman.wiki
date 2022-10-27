@@ -1,7 +1,3 @@
-Welcome to the CodificaHuffman!
-<br/>
-<br/>
-<br/>
 Librerie utilizzate
 ```
 #include <stdio.h>
