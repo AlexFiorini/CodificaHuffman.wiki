@@ -8,7 +8,7 @@ Librerie utilizzate
 #include <malloc.h>
 #include <bits/stdc++.h>
 ```
-Creazione della struct Nodo
+Struct Nodo
 ```
 typedef struct Nodo{
     int freq;	
