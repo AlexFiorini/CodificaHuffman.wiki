@@ -52,19 +52,19 @@ Ciclo iterativo per codificare tutti i nodi e per stampare le codifiche
 ```
 for(i=0; i<N; i++)
 {
+	codi=(Codifica*)malloc(sizeof(Codifica));
 	if(lettere[i]==1)
 	{
-		codificacaratteri(p[0], (char)i, 0, codifica);
-		printf("%c -> ", char(i));
-		for(j=0; j<N; j++)
+		codificacaratteri(p[0], (char)i, codi);
+		fprintf(fp, "%c ", char(i));
+		pointer=codi;
+		do
 		{
-			if(codifica[j]<=1)
-			{
-				printf("%d", codifica[j]);
-			}
-			codifica[j]=2;
-		}
-		printf("\n");
+			fprintf(fp,"%d", pointer->val);
+			pointer=pointer->succ;
+		}while(pointer!=NULL);
+		fprintf(fp, "\n");
 	}
+	free(codi);
 }
 ```
