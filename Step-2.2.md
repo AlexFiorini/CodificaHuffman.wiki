@@ -71,25 +71,25 @@ void salvacod(Nodo* f)
 			do
 			{
 				i=-1;
-				fscanf(fp, "%c", &lett);						//Leggi lettera
+				fscanf(fp, "%c", &lett);						
 				if(lett!=f->lett)
 				{
-						fscanf(fp, "%c", &c);		//Leggi spazio
-						fgets(nul, N, fp);			//Leggi stringa
+						fscanf(fp, "%c", &c);		
+						fgets(nul, N, fp);			
 				}
 				else
 				{
-					c=fgetc(fp);					//Spazio
-					position=ftell(fp);				//Salva posizione prima cifra
+					c=fgetc(fp);					
+					position=ftell(fp);				
 					do
 					{
 						c=fgetc(fp);
 						i++;
-					}while(c=='1' || c=='0');		//Calcola dimensioni codifica
+					}while(c=='1' || c=='0');		
 					fseek(fp, position, SEEK_SET);	//Torna alla prima cifra
 					
-					char codifica[i];				//Crea array
-					fgets(codifica, N, fp);			//Leggi codifica
+					char codifica[i];				
+					fgets(codifica, N, fp);			
 					strcpy(f->codifica, codifica);
 					fclose(fp);
 					salvacod(f->sx);
