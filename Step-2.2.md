@@ -47,7 +47,25 @@ void codificacaratteri(Nodo* f, char lettera, Codifica* codi)
 	}
 }
 ```
+Funzione che salva la codifica di ogni carattere all'interno dell'array codifica che si trova nella struct
+```
+void print2DUtil(Nodo * root, int space) 
+{
+    if (root == NULL)
+        return;
 
+	space += COUNT;
+
+	print2DUtil(root -> dx, space);
+    printf("\n");
+    for (int i = COUNT; i < space; i++)
+        printf(" ");
+
+    printf("%c\n", root -> lett);
+    
+    print2DUtil(root -> sx, space);
+}
+```
 Ciclo iterativo per codificare tutti i nodi e per stampare le codifiche
 ```
 for(i=0; i<N; i++)
