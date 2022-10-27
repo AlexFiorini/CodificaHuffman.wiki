@@ -16,7 +16,7 @@ Creazione della struct Nodo
 typedef struct Nodo{
     int freq;	
     char lett; 
-    int codifica;
+    int codifica[255];
     struct Nodo *sx;
     struct Nodo *dx;
 }Nodo;
