@@ -1,6 +1,3 @@
-Lo step 2 è diviso a sua volta in 4 punti.
-1. Creare l’albero binario delle codifiche ed aggiornarlo ad ogni iterazione.
-
 Librerie utilizzate
 ```
 #include <stdio.h>
