@@ -163,3 +163,22 @@ void sommanodi(Nodo* f, Nodo* q)
 	printf("\n\n");
 }
 ```
+Stampa dell'albero
+```
+void print2DUtil(Nodo * root, int space) 
+{
+    if (root == NULL)
+        return;
+
+	space += COUNT;
+
+	print2DUtil(root -> dx, space);
+    printf("\n");
+    for (int i = COUNT; i < space; i++)
+        printf(" ");
+
+    printf("%c\n", root -> lett);
+    
+    print2DUtil(root -> sx, space);
+}
+```
