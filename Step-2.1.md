@@ -59,31 +59,31 @@ void selectionSort()
     int i, j, min_idx;
     
     
-    for(i=0; i<N; i++) 
+	for(i=0; i<N; i++) 
 	{
 		if(p[i]!=NULL)
 		{
-			// min_idx = posizione del minore
-	        min_idx=i;
 		
+			min_idx=i; 
+
 			for(j=i+1; j<N; j++)
-	        {
-	        	if(p[j]!=NULL)
-	        	{
-	        		if(p[j]->freq < p[min_idx]->freq)
-		            {
-		            	min_idx=j;
+			{
+				if(p[j]!=NULL)
+				{
+					if(p[j]->freq < p[min_idx]->freq)
+					{
+						min_idx=j;
 					}
 				}
 			}
-	        if(min_idx!=i)
-	        {
-	        	Nodo* temp = p[min_idx];
+			if(min_idx!=i)
+			{
+				Nodo* temp = p[min_idx];
 				p[min_idx] =  p[i];
 				p[i] = temp;
-			}	
+			}
 		}
-    }
+	}
 }
 ```
 Funzione che sposta i NULL alla fine dell'array p
