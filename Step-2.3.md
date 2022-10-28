@@ -1,7 +1,7 @@
 Richiama la funzione nel main e stampa al video la concatenazione dei bit della stringa
 ```
 parola=codificapar(stringa);
-printf("Parola codificata: \n%s", parola);
+printf("Parola codificata: %s", parola);
 ```
 
 Funzione che tramite la strcpy e la strcat concatena i bit delle codifiche dei caratteri e ritorna la parola
