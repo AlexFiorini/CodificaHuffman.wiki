@@ -154,13 +154,6 @@ void sommanodi(Nodo* f, Nodo* q)
 	spostanull();
 	selectionSort();
 	spostanodiint();
-	
-	for(i=0; i<N; i++)
-	{
-		if(p[i]!=NULL)
-		printf("i=%d val=%d lett=%c\n", i, p[i]->freq, p[i]->lett);
-	}
-	printf("\n\n");
 }
 ```
 Stampa dell'albero
