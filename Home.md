@@ -17,13 +17,6 @@ typedef struct Nodo{
     struct Nodo *dx;
 }Nodo;
 ```
-Struct Codifica
-```
-typedef struct Codifica{
-	int val;
-	struct Codifica *succ;
-}Codifica;
-```
 Prototipi delle funzioni utilizzate
 ```
 Nodo* Crea(char lett, int freq);
