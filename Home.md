@@ -36,7 +36,7 @@ char* recuperacod(char lettera);
 //Step 2.4
 void decodepar(Nodo *f, char *stringa);
 //Stampa albero
-void print2DUtil(Nodo * root, int space);
+void Stampaalbero(Nodo * root, int space);
 ```
 Array di puntatori di tipo Nodo
 ```
