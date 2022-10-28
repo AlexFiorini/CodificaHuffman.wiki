@@ -1,12 +1,5 @@
 [Non è possibile realizzare la codifica con int](https://stackoverflow.com/a/17713185/19370254)
 
-Struct codifica
-```
-typedef struct Codifica{
-	int val;
-	struct Codifica *succ;
-}Codifica;
-```
 Funzione che serve per capire se il carattere è presente o meno nella stringa
 ```
 void presenza(char* arr, int lett[])
@@ -32,7 +25,7 @@ void presenza(char* arr, int lett[])
 ```
 Funzione per la codifica di un singolo carattere
 ```
-void codificacaratteri(Nodo* f, char lettera, Codifica* codi)
+void codificacaratteri(Nodo* f, char lettera, char* codi)
 {
 	int j;
 	
@@ -42,13 +35,12 @@ void codificacaratteri(Nodo* f, char lettera, Codifica* codi)
 		{
 			if(f->sx->lett==lettera)
 			{
-				codi->val=0;
+				strcat(codi, "0");
 			}
 			else
 			{
-				codi->val=1;
-				codi->succ=(Codifica*)malloc(sizeof(Codifica));
-				codificacaratteri(f->dx, lettera, codi->succ);
+				strcat(codi,"1");
+				codificacaratteri(f->dx, lettera, codi);
 			}
 		}
 	}
@@ -112,19 +104,13 @@ Ciclo iterativo per codificare tutti i nodi e per stampare le codifiche
 ```
 for(i=0; i<N; i++)
 {
-	codi=(Codifica*)malloc(sizeof(Codifica));
+	strcpy(codi, "");
 	if(lettere[i]==1)
-	{
+	{	
 		codificacaratteri(p[0], (char)i, codi);
 		fprintf(fp, "%c ", char(i));
-		pointer=codi;
-		do
-		{
-			fprintf(fp,"%d", pointer->val);
-			pointer=pointer->succ;
-		}while(pointer!=NULL);
-		fprintf(fp, "\n");
+		fprintf(fp,"%s", codi);
+		fprintf(fp, "\n");	
 	}
-	free(codi);
 }
 ```
