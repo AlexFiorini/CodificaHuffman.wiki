@@ -6,7 +6,6 @@ Librerie utilizzate
 #include <string.h>
 #include <windows.h>
 #include <malloc.h>
-#include <bits/stdc++.h>
 ```
 Struct Nodo
 ```
