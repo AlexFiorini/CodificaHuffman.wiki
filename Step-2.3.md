@@ -4,7 +4,7 @@ parola=codificapar(stringa);
 printf("Parola codificata: \n%s", parola);
 ```
 
-Funzione che tramite la strcpy e la strcat concatena i bit delle varie codifiche dei caratteri e ritorna la parola
+Funzione che tramite la strcpy e la strcat concatena i bit delle codifiche dei caratteri e ritorna la parola
 ```
 char* codificapar(char *stringa)
 {
