@@ -1,4 +1,4 @@
-Decodifica della stringa
+Decodifica dell'array di bit
 ```
 void decodepar(Nodo *f, char *stringa)
 {
